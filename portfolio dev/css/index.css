@@ -1,0 +1,98 @@
+/* 1. Reset Básico e Variáveis (NOVA PALETA ROSA) */
+:root {
+    --primary-color: #e91e63; /* Rosa Chiclete/Fúcsia Forte para Destaque */
+    --secondary-color: #ff99ac; /* Rosa Mais Claro para Backgrounds Secundários */
+    --text-color: #333; /* Texto Escuro */
+    --background-color: #fcfcfc; /* Fundo Quase Branco */
+    --light-gray: #fde2e7; /* Rosa Muito Claro/Neutro */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+/* 2. Cabeçalho (Header) */
+header {
+    background: #fff;
+    color: var(--text-color);
+    box-shadow: 0 2px 8px rgba(233, 30, 99, 0.1); /* Sombra suave com toque rosa */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: var(--text-color);
+    font-weight: bold;
+    padding: 10px 0;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* 3. Seção Principal (Hero/Sobre) */
+.hero {
+    background: var(--light-gray); /* Rosa muito claro */
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--primary-color); /* Linha de destaque */
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: var(--primary-color); /* Título em Rosa Forte */
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px; /* Botão
